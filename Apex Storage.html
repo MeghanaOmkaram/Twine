@@ -104,17 +104,117 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 		<div id="init-lacking"><p>Browser lacks capabilities required to play.</p><p>Upgrade or switch to another browser.</p></div>
 		<div id="init-loading"><div>Loading&hellip;</div></div>
 	</div>
-	<tw-storydata name="Apex Storage" startnode="1" creator="Twine" creator-version="2.12.1" format="SugarCube" format-version="2.37.3" ifid="A011551C-74F0-4926-B554-12C20FB99FFE" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css"></style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-passagedata pid="1" name="Start" tags="" position="625,250" size="100,100">[img[breakroom.webp]]
+	<tw-storydata name="Apex Storage" startnode="1" creator="Twine" creator-version="2.12.1" format="SugarCube" format-version="2.37.3" ifid="A011551C-74F0-4926-B554-12C20FB99FFE" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">
+/* ===== APEX STORAGE: GENERAL APPEARANCE ===== */
+
+body {
+    background-color: #17191b;
+    color: #c9c9c9;
+    font-family: "Courier New", monospace;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+#passages {
+    max-width: 800px;
+    margin: auto;
+}
+
+.passage {
+    padding: 20px;
+}
+
+/* ===== LINKS ===== */
+
+a {
+    color: #b8b8b8;
+    text-decoration: none;
+    border-bottom: 1px solid #666;
+}
+
+a:hover {
+    color: white;
+    border-bottom-color: white;
+}
+
+/* ===== CHOICE COLORS ===== */
+
+.danger a {
+    color: #d36b6b;
+}
+
+.warning a {
+    color: #d6b96b;
+}
+
+.escape a {
+    color: #91aaa0;
+}
+
+/* ===== DOCUMENTS AND RECORDS ===== */
+
+.document {
+    background: #292b2c;
+    border-left: 3px solid #b9a36b;
+    padding: 14px 18px;
+    margin: 18px 0;
+    color: #d6d0bc;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* ===== COMPANY SYSTEM MESSAGES ===== */
+
+.system {
+    color: #bd6666;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.resolved {
+    color: #c36b6b;
+    font-weight: bold;
+}
+
+/* ===== HANDWRITING / NOTES ===== */
+
+.handwriting {
+    color: #d6c8a5;
+    font-style: italic;
+    font-family: Georgia, serif;
+}
+
+/* ===== PASSAGE HEADINGS ===== */
+
+.passage-title {
+    color: #dedede;
+    font-size: 24px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+/* ===== LATE-GAME CORRUPTION ===== */
+
+.corrupted {
+    color: #b96b6b;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-passagedata pid="1" name="Start" tags="" position="625,250" size="100,100">[img[breakroom.webp]]
 
 The fluorescent tubes in the Apex Storage breakroom flicker somewhere between &quot;annoying&quot; and &quot;seizure,&quot; and nobody has complained. Partly because the maintenance log lists three separate electrical repairs, each stamped RESOLVED in a different person&#39;s handwriting, and partly because I have learned, over four years and eleven supervisors, that reporting a problem at this company only gets you assigned the problem.
 
-&#39;&#39;MAINTENANCE LOG, FLOOR 2 BREAKROOM&#39;&#39;
+&lt;div class=&quot;document&quot;&gt;
 
-03/14 — Lighting flicker. RESOLVED (J.R.)
+MAINTENANCE LOG, FLOOR 2 BREAKROOM
 
-05/02 — Lighting flicker. Ballast replaced. RESOLVED (illegible)
+03/14 --- Lighting flicker. RESOLVED (J.R.)
 
-08/19 — Lighting flicker. See 03/14. RESOLVED (D.)
+05/02 --- Lighting flicker. Ballast replaced. RESOLVED (illegible)
+
+08/19 --- Lighting flicker. See 03/14. RESOLVED (D.)
+
+&lt;/div&gt;
 
 I sit in a cracked vinyl chair and peel the foil off my Hot Pocket. The cheese has escaped through a hole in the crust and welded itself to the paper plate. I take a bite anyway, burn the roof of my mouth, and spend the next ninety seconds investigating the damage with my tongue like a man who has been told there is a leak somewhere in the house.
 
@@ -162,7 +262,7 @@ Naturally.
 
 I open the first folder.
 
-&#39;&#39;EMPLOYEE RECORDS — FLOOR 3&#39;&#39;
+&#39;&#39;EMPLOYEE RECORDS --- FLOOR 3&#39;&#39;
 
 &lt;img src=&quot;logbook.jpg&quot; width=&quot;400&quot;&gt;
 
@@ -192,7 +292,11 @@ Then I notice the notebook.
 
 Its first page contains a handwritten sentence.
 
-&#39;If you&#39;re reading this, do not let them show you the photograph.&#39;
+&lt;div class=&quot;handwriting&quot;&gt;
+
+If you&#39;re reading this, do not let them show you the photograph.
+
+&lt;/div&gt;
 
 I recognize the handwriting.
 
@@ -231,11 +335,17 @@ I stare at it for a moment, then look down. A narrow strip of paper lies beside 
 
 It&#39;s a maintenance report.
 
-&#39;&#39;UNIT 304 --- FLOOR 3&#39;&#39;
+&lt;div class=&quot;document&quot;&gt;
 
-&#39;&#39;REPORTED ISSUE:&#39;&#39; Occupant refuses to leave.
+UNIT 304 --- FLOOR 3
 
-&#39;&#39;STATUS:&#39;&#39; RESOLVED.
+Occupant refuses to leave.
+
+STATUS: &lt;span class=&quot;resolved&quot;&gt;RESOLVED&lt;/span&gt;
+
+The clock will not move until the occupant is accounted for.
+
+&lt;/div&gt;
 
 The date is tomorrow.
 
@@ -281,7 +391,7 @@ This is not unusual.
 
 The next morning, I arrive at work to find an email waiting in my inbox.
 
-&#39;&#39;SUBJECT: UNREPORTED STORAGE UNIT — FLOOR 3&#39;&#39;
+&#39;&#39;SUBJECT: UNREPORTED STORAGE UNIT --- FLOOR 3&#39;&#39;
 
 &#39;&#39;FROM: MANAGEMENT&#39;&#39;
 
@@ -432,14 +542,14 @@ The handwriting is familiar.
 &#39;You were supposed to leave.&#39;
 
 &lt;&lt;if $hasKey&gt;&gt;
-[[Unlock the door and enter-&gt;Enter304]]
+@@.danger;[[Unlock the door and enter-&gt;Enter304]]@@
 &lt;&lt;else&gt;&gt;
-[[Try the locked door again-&gt;Keyhole]]
+@@.warning;[[Try the locked door again-&gt;Keyhole]]@@
 &lt;&lt;/if&gt;&gt;
 
-[[Look through the keyhole-&gt;Keyhole]]
+@@.warning;[[Look through the keyhole-&gt;Keyhole]]@@
 
-[[Walk away and investigate the other storage units-&gt;OtherUnits]]</tw-passagedata><tw-passagedata pid="8" name="Refuse" tags="" position="625,625" size="100,100">&quot;No,&quot; I say.
+@@.escape;[[Walk away and investigate the other storage units-&gt;OtherUnits]]@@</tw-passagedata><tw-passagedata pid="8" name="Refuse" tags="" position="625,625" size="100,100">&quot;No,&quot; I say.
 
 My supervisor looks up.
 
@@ -524,7 +634,7 @@ Instead, he turns the page.
 
 A maintenance report is clipped to the back.
 
-&#39;&#39;03/14 — Employee reported missing. Floor 3.&#39;&#39;
+&#39;&#39;03/14 --- Employee reported missing. Floor 3.&#39;&#39;
 
 &#39;&#39;STATUS: RESOLVED.&#39;&#39;
 
@@ -560,11 +670,11 @@ A maintenance log rests beside it.
 
 I open the first page.
 
-&#39;&#39;03/14 — Lighting flicker.&#39;&#39;
+&#39;&#39;03/14 --- Lighting flicker.&#39;&#39;
 
-&#39;&#39;05/02 — Lighting flicker. Ballast replaced.&#39;&#39;
+&#39;&#39;05/02 --- Lighting flicker. Ballast replaced.&#39;&#39;
 
-&#39;&#39;08/19 — Lighting flicker. See 03/14.&#39;&#39;
+&#39;&#39;08/19 --- Lighting flicker. See 03/14.&#39;&#39;
 
 The dates repeat down the page.
 
@@ -572,7 +682,7 @@ Again and again.
 
 At the very bottom is a fresh entry.
 
-&#39;&#39;TODAY — Employee entered Unit 304.&#39;&#39;
+&#39;&#39;TODAY --- Employee entered Unit 304.&#39;&#39;
 
 &#39;&#39;STATUS: RESOLVED.&#39;&#39;
 
@@ -894,7 +1004,7 @@ Inside are several manila folders, a brass key, and a small black notebook.
 
 I open the first folder.
 
-&#39;&#39;EMPLOYEE RECORDS — FLOOR 3&#39;&#39;
+&#39;&#39;EMPLOYEE RECORDS --- FLOOR 3&#39;&#39;
 
 The first page has my photograph.
 
@@ -914,9 +1024,13 @@ It&#39;s mine.
 
 I open the maintenance log.
 
-&#39;&#39;12/07 — Employee assigned to Unit 304.&#39;&#39;
+&#39;&#39;12/07 --- Employee assigned to Unit 304.&#39;&#39;
 
-&#39;&#39;STATUS: RESOLVED.&#39;&#39;
+&lt;div class=&quot;system&quot;&gt;
+
+12/07 — EMPLOYEE STATUS: RESOLVED.
+
+&lt;/div&gt;
 
 &#39;&#39;THE END.&#39;&#39;
 </tw-passagedata><tw-passagedata pid="17" name="EndingResolved" tags="" position="562.5,1000" size="100,100">
@@ -978,6 +1092,12 @@ The door is numbered 304.
 
 I work on Floor 2.
 
+&lt;div class=&quot;system&quot;&gt;
+
+12/07 — EMPLOYEE STATUS: RESOLVED.
+
+&lt;/div&gt;
+
 &#39;&#39;THE END.&#39;&#39;
 </tw-passagedata><tw-passagedata pid="18" name="EndingEscape" tags="" position="750,1000" size="100,100">
 I drive home.
@@ -1000,15 +1120,15 @@ Inside is a photocopy of a maintenance log.
 
 &#39;&#39;MAINTENANCE LOG, FLOOR 2 BREAKROOM&#39;&#39;
 
-03/14 — Lighting flicker. RESOLVED (J.R.)
+03/14 --- Lighting flicker. RESOLVED (J.R.)
 
-05/02 — Lighting flicker. Ballast replaced. RESOLVED (illegible)
+05/02 --- Lighting flicker. Ballast replaced. RESOLVED (illegible)
 
-08/19 — Lighting flicker. See 03/14. RESOLVED (D.)
+08/19 --- Lighting flicker. See 03/14. RESOLVED (D.)
 
 At the bottom, a new entry has been added.
 
-&#39;&#39;12/07 — Employee failed to report for scheduled shift.&#39;&#39;
+&#39;&#39;12/07 --- Employee failed to report for scheduled shift.&#39;&#39;
 
 &#39;&#39;STATUS: RESOLVED.&#39;&#39;
 
@@ -1017,6 +1137,12 @@ I throw the paper away.
 That night, the lights in my apartment flicker.
 
 I don&#39;t complain.
+
+&lt;div class=&quot;system&quot;&gt;
+
+12/07 — EMPLOYEE STATUS: RESOLVED.
+
+&lt;/div&gt;
 
 &#39;&#39;THE END.&#39;&#39;
 </tw-passagedata><tw-passagedata pid="19" name="StoryInit" tags="" position="800,225" size="100,100">&lt;&lt;set $hasKey = false&gt;&gt;
